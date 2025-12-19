@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Oswald:wght@200..700&display=swap"
+            rel="stylesheet">
+
+        <link href="css/style.css" rel="stylesheet">
+        <link href="css/nav.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+
+
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="img/CK-monogram-from-MakeMonogram.com-1765412493993.svg"
+                        alt="logo">
+                    <h1> Web Dev 1 </h1>
+                </div>
+                <input type="checkbox" id="navcheck" class="navcheckbox">
+                <label for="navcheck" class="navtoggle" <svg class="menu"
+                    viewBox="0 0 448 512" width="100" title="times"></svg>
+                    <div class="navlinks">
+                        <ul>
+                            <li><a href="#bio" class=navlinks> Bio</a></li>
+                            <li><a href="#gallery" class=navlinks> Gallery</a>
+                            </li>
+                            <li><a href="#lit" class=navlinks> Blog</a></li>
+                            <li><a href="#contact" class=navlinks> Contact
+                                    Me</a>
+                            </li>
+                        </ul>
+                    </div>
+            </nav>
+
+        </header>
+        <!--Hero-->
+        <main>
+            <section id="hero">
+                <img src="img/CK-logo-black.png" alt="logo">
+                <div>
+                    <p> Christopher Kucsma</p>
+                    <p>Located in Flemington, NJ</p>
+                </div>
+            </section>
+            <section id="bio">
+
+                <h2>Biography </h2>
+                <p>
+                    My name is Christopher Kucsma. As of the making of this, I
+                    am ready to start my
+                    final semester at RVCC. I went to South Hunterdon Regional
+                    High School where I
+                    first got my start at HTML, but back then it didn’t fully
+                    catch my attention
+                    until now. Before that, y first introduction to coding was
+                    at an out-of-school
+                    program which taught how to code for games, using programs
+                    like Unity.
+                </p>
+                <img src="img/IMG_1721.png" alt="selfie">
+                <figcaption>Less than flattering selfie</figcaption>
+            </section>
+            <!--Hobbies-->
+            <section id="hobbies">
+                <h2> Hobbies: </h2>
+                <ul>
+                    <li>Video Games--I believe that video games are one of the
+                        best forms of art. A lot of games are
+                        made with the intent to have fun, and that’s exactly
+                        what a game should be. It’s
+                        even better when a game is paired with a great story,
+                        which is what I really
+                        like to look for. Expedition 33 is my prime example-Game
+                        of the Year winner,
+                        2025.
+                    </li>
+
+                    <li>Reading--I’ve always liked to read. I’ve always been an
+                        avid Star Wars fan, and there are
+                        certain books that have sprung from the franchise that
+                        have always been my
+                        favorites, such as Heir to the Empire by Timothy Zahn
+                        and his trilogies.</li>
+
+                    <li>Creative Writing--Creative writing has always been a
+                        great source for me to be able to be
+                        creative. I first started back in a class about it in my
+                        senior year, and when
+                        our final project was to do a short, 5 page,
+                        double-spaced story, I thought that
+                        wasn’t enough space to tell something truly developed.
+                        It was first attempt at
+                        actually writing something, but I turned in ten+ pages
+                        of a sci-fi tale: easily
+                        still one of my favorites.</li>
+
+                    <li>Comic Book Collecting--I first got into comics after I
+                        watched Avengers: Infinity War (which was my
+                        first ever Marvel movie outside of the first two
+                        Guardians of the Galaxy’s).
+                        Since then, I’ve got hundreds of comics of all sorts of
+                        characters, art styles,
+                        writing styles, and much more. There’s a lot of ideas in
+                        them that are so wacky
+                        that it’s awesome.</li>
+
+                </ul>
+            </section>
+            <!--Photo Gallery-->
+            <section id="gallery">
+                <h2>Photo Gallery</h2>
+                <hr>
+                <figure>
+                    <img src="img/Lego-640w.jpg" alt="Lego Rivendell">
+                    <figcaption> Lego Rivendell-Lord of the Rings. One of my
+                        favorites.</figcaption>
+                </figure>
+                <hr>
+                <figure>
+                    <img id="DP" src="img/Comics-640w.jpg" alt="Dp/Wolverine">
+                    <figcaption>Some of my most newly prized comics. Btoh are
+                        variant covers, and I got the last at my local store.
+                    </figcaption>
+                </figure>
+                <hr>
+                <figure>
+                    <img src="img/MoonKnight-640w.jpg" alt="RivalsVictory">
+                    <figcaption>I play as Moon Knight in Marvel Rivals. He's a
+                        very fun character to play.</figcaption>
+                </figure>
+            </section>
+            <br>
+            <!--Embeded Video-->
+            <section id="video">
+                <h2>A Short Video</h2>
+
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/IMNTywqL4b4?si=YgUcYms5pDEU1AjK"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+            </section>
+            <!--Blog-->
+            <article id="lit">
+                <h2>CSS Image Sprites: A Blog </h2>
+                <div>
+                    <p>CSS Image Sprites are a technique that's used where many
+                        small images are used(like buttons or UI elements),
+                        and they're combined into one larger file that's called
+                        a sprite sheet. The thing is, the browser doesn't
+                        download each image speartely,but instead it downloads
+                        just the singla image. Once it does that, CSS is used to
+                        show only the specific part of the sprite that
+                        corresponds to the desired icon.
+                    </p>
+                    <p>
+                        The reason that sprites became popular was because they
+                        signifigantly reduced the number of HTTP requests
+                        a page needed to make, especially when there were a lot
+                        of small images involved. When there's fewer requests to
+                        handle,
+                        that means faster loading times. This was definetly
+                        prevalent then under older web protocols. Another
+                        benefit to sprites was that they prevented flickering
+                        when switching images-for example, if a button were to
+                        change its appearance when hovering over it.
+                    </p>
+                    <p>
+                        This doesn't mean that Sprites didn't come with
+                        downsides. Let's say a new icon had to added in. That
+                        creates a new set of complications. That means that the
+                        composite image has to be modified in order to fit the
+                        new image in,
+                        and that means that a lot of coordinates have to be
+                        adjusted in CSS. IT just takes up a lot of time to fix.
+                        If an icon is moved or removed, then other postiions can
+                        shift, and when that happens the sprites across the
+                        stylesheet have to update.
+                        Also, Sprites have lost some of their usefulness as of
+                        late. There's programs like HTTP/2 that educe the number
+                        of multiple small requests,
+                        and so the advantage that CSS sprites had back in the
+                        first HTTP isn't as strong.
+                    </p>
+                    <p>
+                        But those downsides don't mean that CSS sprites are
+                        useless, as they can be used in specifc scenarios. WHen
+                        dealing with small images that don't need or rarely need
+                        updates,
+                        sprites can sill be useful. Since sprites can preload
+                        all the assets at once, it can improve consistency, and
+                        as said before, prevent flickering on hover. CSS sprites
+                        are still good tools as
+                        methods of web development develop, but their use has
+                        changed to more niche situations. It just needs the
+                        right context.
+                    </p>
+
+
+                </div>
+                <!--Contact Info-->
+                <section id="contact">
+                    <h2>Contact Us: </h2>
+                    <form id="contactForm" name="contactForm" method="post"
+                        data-netlify="true">
+
+                    </form>
+                    <fieldset>
+                        <legend> Contact Form </legend>
+                        <div id="formElements">
+                            <!--Name-->
+                            <label for="name"> Name (required)</label>
+                            <input type="text" id="name" name="name" required>
+
+                            <!--Email-->
+                            <label for="email"> Email (required)</label>
+                            <input type="email" id="email" name="email"
+                                required>
+
+                            <label for="phone"> Phone (optional)</label>
+                            <input type="tel" id="phone" name="phone">
+
+                            <label for="phonetype"> Phone Type
+                                (optional)</label>
+                            <select id="phonetype" name="phonetype">
+                                <option value="">Select Phone Type</option>
+                                <option value="Mobile">Mobile</option>
+                                <option value="Work">Work </option>
+                                <option value="Home">Home</option>
+                            </select>
+
+                            <label for="message"> Message (optional)</label>
+                            <textarea id="message" name="message"
+                                rows="8"> </textarea>
+                            <fieldset>
+                                <legend>Would You Like A Reply?</legend>
+
+                                <ul>
+                                    <li>
+                                        <input type="radio" id="message-yes"
+                                            name="reply">
+                                        <label for=message-yes></label> I Would
+                                    </li>
+                                    <li><input type="radio" id="message-no"
+                                            name="reply" checked>
+                                        <label for="message-no"></label> I
+                                        Would Not
+                                    </li>
+                                </ul>
+
+                            </fieldset>
+                            <button type="submit">Send!</button>
+                        </div>
+
+                    </fieldset>
+                </section>
+            </article>
+            <!--Footer-->
+        </main>
+        <p>Now on Netlify!</p>
+        <footer>
+            &copy;2025 - Christopher Kucsma
+            <br>
+            <a href="https://github.com/RVCC-IDMX/about-me-ChrisKucsma">Link to
+                my Repo!</a>
+        </footer>
+
+    </body>
+
+</html>
