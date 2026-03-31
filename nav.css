@@ -1,0 +1,76 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    background-color: #232626;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    list-style-type: none;
+    position: fixed;
+    display: none;
+}
+
+#navbar-links li{
+    list-style: none;
+    display: block;
+    padding: 0.5em 0;
+    font-size: 1.5rem;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+    letter-spacing: 2px;
+    display: inline-block;
+    list-style-type: none;
+}
+
+#navbar-links a{
+    color: whitesmoke;
+    background-attachment: 232626;
+    list-style-type: none;
+}
+
+#a{
+    color: white;
+}
+
+#a:hover,#b:hover,#c:hover,#d:hover,#e:hover{
+    color: red;
+}
+
+#b{
+    color: white;
+}
+#c{
+    color: white;
+}
+#d{
+    color: white;
+}
+#e{
+    color: white;
+}
+
+#navtoggle:checked ~ .navbar{
+    display: block;
+}
+
+#navtoggle{
+    display: none;
+}
+
+#t{
+    position: fixed;
+    width: 100px;
+    height: 20px;
+    color: white;
+    font-size: 50px;
+}

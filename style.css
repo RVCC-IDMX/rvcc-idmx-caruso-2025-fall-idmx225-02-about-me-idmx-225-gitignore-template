@@ -1,0 +1,171 @@
+body {
+    justify-content: center;
+    text-align: center;
+    background-color: #3D5761;
+    color: #ff553b;
+    font-family: "Ubuntu";
+ }
+
+#origami {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+#top{
+    padding: 2rem;
+    background-color: rgb(31, 55, 52);
+    border: 1rem solid #ff553b;
+}
+#center{
+    padding: 2.5rem;
+    border: 1rem solid #223035;
+}
+#bio{
+    padding: 2rem;
+    background-color: rgb(31, 55, 52);
+    border: 1rem solid #ff553b;
+}
+
+#hobbies{
+    text-align: left;
+}
+
+#hobby{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 40px;
+}
+
+#lit{
+    border: 10px solid #ff553b;
+    padding: 25px;
+}
+
+#form-elements{
+    display: grid;
+    text-align: left;
+}
+
+#contactForm{
+    padding: 10px;
+    color: white;
+    font-weight: bolder;
+}
+
+#form-elements{
+    margin: 10px;
+}
+
+#name{
+    margin-top: 10px;
+        margin-bottom: 10px;
+
+    background-color: #1c282d;
+    height: 22px;
+    width: inherit;
+    border-radius: 20px;
+    border-color: transparent;
+    color: white;
+}
+
+#email{
+    margin-top: 10px;
+        margin-bottom: 10px;
+
+    background-color: #1c282d;
+    height: 22px;
+    width: inherit;
+    border-radius: 20px;
+    border-color: transparent;
+        color: white;
+
+}
+
+#phone{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #1c282d;
+    height: 22px;
+    width: inherit;
+    border-radius: 20px;
+    border-color: transparent;
+        color: white;
+
+}
+
+#phonetype{
+    margin-top: 10px;
+    background-color: #1c282d;
+    color: white;
+    border-color: transparent;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+#message{
+    margin-top: 10px;
+    background-color: #1c282d;
+    border-color: transparent;
+    margin-bottom: 10px;
+        color: white;
+
+}
+
+#send{
+    width: inherit;
+    height: 50px;
+    border-radius: 20px;
+    border-color: transparent;
+    margin-top: 10px;
+    background-color: #ff553b;
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bolder;
+}
+
+#contactus{
+    margin-top: 70px;
+}
+
+#amogh{
+    border-radius: 50%;
+    border: 0.5rem solid #ff553b;
+}
+
+#space:hover{
+    border: 0.5rem solid #ff553b;
+    border-radius: 10px;
+}
+
+#yosemite:hover{
+    border: 0.5rem solid #ff553b;
+    border-radius: 10px;
+}
+
+#horse:hover{
+    border: 0.5rem solid #ff553b;
+    border-radius: 10px;
+}
+
+#bg:hover{
+    background-color: skyblue;
+}
+
+#bord{
+    background-color: black;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#bord:hover{
+    border-radius: 40px;
+}
+
+#transparency{
+    background-color: black;
+}
+#transparency:hover{
+    opacity: 0.4;
+}
